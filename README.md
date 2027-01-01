@@ -42,7 +42,7 @@
 - 🌐 [Website](https://jrofficial.org)  
 - 💬 [Discord](https://discord.gg/d4kfXDrcG8)  
 - 🐦 [Twitter/X](https://x.com/jr_suite)  
-- ❤️ [YouTube](https://www.youtube.com/@junior.software?si=PV8v8Rx56eo-TD63)  
+- ❤️ [YouTube](https://www.youtube.com/@jr_suite)  
 - 🔥 [Reddit](https://www.reddit.com/r/jr_tech/)  
 
 ---
